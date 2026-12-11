@@ -43,3 +43,4 @@ A Dockerized AI Notes application built with **Next.js**, **FastAPI**, **Postgre
 
 > If Ollama is unavailable or the model is not pulled yet, the app displays a friendly error message while keeping all Notes CRUD features fully functional.
 # AI-NOTE-APP
+# AI-NOTE-APP
